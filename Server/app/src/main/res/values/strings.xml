@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">BLE Sync Watch</string>
+    
+    <!-- Status -->
+    <string name="server_status">Server Status</string>
+    <string name="status_stopped">Server Stopped</string>
+    <string name="status_advertising">Advertising</string>
+    <string name="status_connected">Connected to Phone</string>
+    
+    <!-- Notifications -->
+    <string name="notifications_title">Notifications</string>
+    <string name="no_notifications">No notifications yet</string>
+    <string name="notifications_count">%1$d notifications</string>
+    
+    <!-- Buttons -->
+    <string name="btn_start_server">Start Server</string>
+    <string name="btn_stop_server">Stop Server</string>
+    <string name="btn_clear_notifications">Clear All</string>
+    
+    <!-- Errors -->
+    <string name="error_ble_not_supported">BLE is not supported on this device</string>
+    <string name="error_bluetooth_disabled">Bluetooth is disabled</string>
+    <string name="error_server_start_failed">Failed to start BLE server</string>
+    
+    <!-- Time formats -->
+    <string name="time_just_now">Just now</string>
+    <string name="time_minutes_ago">%1$dm ago</string>
+    <string name="time_hours_ago">%1$dh ago</string>
+    <string name="time_days_ago">%1$dd ago</string>
+</resources>

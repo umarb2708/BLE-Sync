@@ -1,0 +1,30 @@
+# Project-wide .gitignore
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Generated files
+bin/
+gen/
+out/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Misc
+*~
+.swp

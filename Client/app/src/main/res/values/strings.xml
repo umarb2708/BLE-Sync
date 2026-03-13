@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">BLE Sync Phone</string>
+    <string name="connection_status">Connection Status</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connected">Connected to %1$s</string>
+    <string name="status_scanning">Scanning for watch...</string>
+    <string name="status_connecting">Connecting...</string>
+    <string name="last_notification_sent">Last Notification Sent</string>
+    <string name="no_notifications_yet">No notifications sent yet</string>
+    <string name="btn_reconnect">Reconnect</string>
+    <string name="btn_send_test">Send Test Notification</string>
+    <string name="btn_notification_settings">Open Notification Settings</string>
+    <string name="permission_rationale_bluetooth">Bluetooth permission is required to connect to your watch</string>
+    <string name="permission_rationale_notification">Notification access is required to sync notifications to your watch</string>
+    <string name="error_ble_not_supported">BLE is not supported on this device</string>
+    <string name="error_bluetooth_disabled">Please enable Bluetooth</string>
+    <string name="test_notification_title">Test Notification</string>
+    <string name="test_notification_body">This is a test notification from BLE Sync</string>
+    <string name="notification_format">%1$s: %2$s</string>
+</resources>
